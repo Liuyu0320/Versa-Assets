@@ -1,2 +1,3 @@
-# Versa-Assets
-Static media and screensaver assets for Liuyu0320/Versa
+# Versa Assets
+
+Static media & screensaver assets hosted for [Liuyu0320/Versa](https://github.com/Liuyu0320/Versa), keeping the main Versa repository Releases clean with application installers only.
